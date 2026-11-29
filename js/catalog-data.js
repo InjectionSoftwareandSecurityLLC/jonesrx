@@ -18,10 +18,10 @@ window.CATALOG = {
       "appleUrl": "https://music.apple.com/us/album/over-u/6821119879?i=6821119880&uo=4",
       "spotifyUrl": "",
       "popularity": null,
-      "plays": "59",
+      "plays": "60",
       "playSources": {
         "soundcloud": 4,
-        "youtube": 55
+        "youtube": 56
       },
       "local": "assets/catalog/over-u.mp3"
     },
@@ -399,10 +399,10 @@ window.CATALOG = {
       "appleUrl": "https://music.apple.com/us/album/vices/1778581995?i=1778581998&uo=4",
       "spotifyUrl": "",
       "popularity": null,
-      "plays": "113",
+      "plays": "114",
       "playSources": {
         "soundcloud": 88,
-        "youtube": 25
+        "youtube": 26
       },
       "local": "assets/catalog/vices.mp3"
     },
@@ -534,8 +534,8 @@ window.CATALOG = {
     "releaseCount": 9,
     "firstYear": "2023",
     "latestYear": "2026",
-    "streams": "12,810",
-    "monthlyListeners": "129",
+    "streams": "12,812",
+    "monthlyListeners": "121",
     "topTrack": "Painful · 5,513",
     "showsPlayed": 3,
     "followers": "4,797"
