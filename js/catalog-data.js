@@ -209,10 +209,10 @@ window.CATALOG = {
       "appleUrl": "https://music.apple.com/us/album/painful/1779309073?i=1779309501&uo=4",
       "spotifyUrl": "",
       "popularity": null,
-      "plays": "5513",
+      "plays": "5514",
       "playSources": {
         "spotify": 4794,
-        "soundcloud": 60,
+        "soundcloud": 61,
         "youtube": 659
       },
       "local": "assets/catalog/painful.mp3"
@@ -534,10 +534,10 @@ window.CATALOG = {
     "releaseCount": 9,
     "firstYear": "2023",
     "latestYear": "2026",
-    "streams": "12,820",
-    "monthlyListeners": "106",
-    "topTrack": "Painful · 5,513",
+    "streams": "12,821",
+    "monthlyListeners": "99",
+    "topTrack": "Painful · 5,514",
     "showsPlayed": 3,
-    "followers": "4,797"
+    "followers": "4,796"
   }
 };
