@@ -537,7 +537,7 @@ window.CATALOG = {
     "streams": "12,821",
     "monthlyListeners": "103",
     "topTrack": "Painful · 5,514",
-    "showsPlayed": 3,
+    "showsPlayed": 5,
     "followers": "4,796"
   }
 };

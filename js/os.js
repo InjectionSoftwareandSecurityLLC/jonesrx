@@ -1328,12 +1328,14 @@
     }
 
     // the one stat the browser can read live; Spotify/SoundCloud counts cannot be
+    const STATIC_PAST_SHOWS = 2;         // keep in step with STATIC_EVENTS in events.js
     async function catLiveShows() {
         const r = await fetch('https://rest.bandsintown.com/artists/id_15564526/events' +
             '?app_id=26113258b4b0ab3265bf61cdb27edeab&date=past');
         if (!r.ok) throw new Error('bit ' + r.status);
         const j = await r.json();
-        return Array.isArray(j) ? j.length : null;
+        // + the static shows in events.js that Bandsintown doesn't list
+        return Array.isArray(j) ? j.length + STATIC_PAST_SHOWS : null;
     }
 
     async function refreshCatalog() {
