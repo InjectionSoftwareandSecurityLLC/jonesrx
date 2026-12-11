@@ -61,6 +61,13 @@
 
     const LS = { unlocked: 'alter_unlocked', theme: 'alter_theme' };
 
+    // which deploy this page is: every ?v= content hash on it, joined. build.sh rewrites
+    // them whenever a file changes, so a deploy changes this and the cached live feeds
+    // (catalogue/stats, merch) saved under an older one are dropped, never shown stale.
+    // A function, not a constant: the script tags after os.js aren't parsed yet up here.
+    const deployId = () => [...document.querySelectorAll('script[src*="?v="], link[href*="?v="]')]
+        .map(el => (el.getAttribute('src') || el.getAttribute('href')).split('?v=')[1]).join('.');
+
     // set a URL here to make the cube's "nemo" a clickable portal while the white theme is active
     const NEMO_PORTAL = 'https://on.soundcloud.com/XLSQVcOR2MY7O37FdG';
 
@@ -1344,7 +1351,7 @@
         window.ALTER_CATALOG_BAKED = baked;
         try {
             const c = JSON.parse(localStorage.getItem(CAT_CACHE) || 'null');
-            if (c && Date.now() - c.at < CAT_TTL && c.data && c.data.tracks.length) {
+            if (c && c.v === deployId() && Date.now() - c.at < CAT_TTL && c.data && c.data.tracks.length) {
                 window.CATALOG = c.data;
                 renderCatalog(); renderAbout();
                 return;
@@ -1357,7 +1364,7 @@
                 if (shows != null) data.stats.showsPlayed = shows;
             } catch (e) {}
             window.CATALOG = data;
-            try { localStorage.setItem(CAT_CACHE, JSON.stringify({ at: Date.now(), data })); } catch (e) {}
+            try { localStorage.setItem(CAT_CACHE, JSON.stringify({ at: Date.now(), v: deployId(), data })); } catch (e) {}
             renderCatalog(); renderAbout();
         } catch (e) {
             // the baked copy is already on screen
@@ -1704,7 +1711,7 @@
     function mrCached() {
         try {
             const c = JSON.parse(localStorage.getItem(MR_CACHE) || 'null');
-            if (c && Date.now() - c.at < MR_TTL && Array.isArray(c.items) && c.items.length) return c.items;
+            if (c && c.v === deployId() && Date.now() - c.at < MR_TTL && Array.isArray(c.items) && c.items.length) return c.items;
         } catch (e) {}
         return null;
     }
@@ -1714,7 +1721,7 @@
         if (!r.ok) throw new Error('feed ' + r.status);
         const items = mrShape((await r.json()).products);
         if (!items.length) throw new Error('feed empty');
-        try { localStorage.setItem(MR_CACHE, JSON.stringify({ at: Date.now(), items })); } catch (e) {}
+        try { localStorage.setItem(MR_CACHE, JSON.stringify({ at: Date.now(), v: deployId(), items })); } catch (e) {}
         return items;
     }
 
