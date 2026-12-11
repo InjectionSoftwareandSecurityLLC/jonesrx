@@ -24,6 +24,20 @@ const EVENT_LINKS = {
     '2026-05-06': 'https://bridgingmusic.com/event/austin-minifest-5-6-26/'
 };
 
+// shows that predate the Bandsintown page and aren't on it. Same shape as a
+// Bandsintown event, merged in after the fetch. Adding one? Bump STATIC_PAST_SHOWS
+// in os.js and tools/fetch_catalog.py so the played count matches.
+const STATIC_EVENTS = [
+    // the first Jones RX show; 11 AM is when the all-day fest opened
+    { datetime: '2023-07-22T11:00:00', url: '',
+      venue: { name: 'Summer Wasteland Festival \u2014 The Cuckoo\u2019s Nest', location: 'Columbus, GA',
+               region: 'GA', country: 'United States' } },
+    // Black Friday show
+    { datetime: '2024-11-29T19:00:00', url: '',
+      venue: { name: 'Live at The Loft', location: 'Columbus, GA',
+               region: 'GA', country: 'United States' } }
+];
+
 // layout sampler, shown only with ?demoevents=1 — never for a normal visitor
 const DEMO_EVENTS = [
     { datetime: new Date(Date.now() + 864e5 * 12).toISOString().slice(0, 19),
@@ -179,6 +193,7 @@ async function fetchEvents() {
         return;
     }
 
+    events = events.concat(STATIC_EVENTS);
     if (new URLSearchParams(location.search).has('demoevents')) events = events.concat(DEMO_EVENTS);
 
     const now = Date.now();

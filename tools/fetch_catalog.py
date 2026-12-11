@@ -36,6 +36,7 @@ BIT_ARTIST = "id_15564526"                              # the name endpoint serv
 BIT_APP_ID = "26113258b4b0ab3265bf61cdb27edeab"      # same id the events page uses
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "js" / "catalog-data.js"
+STATIC_PAST_SHOWS = 2   # shows Bandsintown can't list: STATIC_EVENTS in js/events.js
 MANUAL = ROOT / "data" / "stats-manual.json"
 AUDIO_DIR = ROOT / "assets" / "catalog"
 
@@ -107,8 +108,8 @@ def shows_played(previous):
         return previous
     today = datetime.date.today().isoformat()
     played = [e for e in events if str(e.get("datetime", ""))[:10] <= today]
-    print(f"  bandsintown: {len(played)} past shows")
-    return len(played)
+    print(f"  bandsintown: {len(played)} past shows, + {STATIC_PAST_SHOWS} static")
+    return len(played) + STATIC_PAST_SHOWS
 
 
 def slug(s):
