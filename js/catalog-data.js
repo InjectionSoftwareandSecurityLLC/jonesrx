@@ -18,10 +18,10 @@ window.CATALOG = {
       "appleUrl": "https://music.apple.com/us/album/over-u/6821119879?i=6821119880&uo=4",
       "spotifyUrl": "",
       "popularity": null,
-      "plays": "61",
+      "plays": "62",
       "playSources": {
         "soundcloud": 4,
-        "youtube": 57
+        "youtube": 58
       },
       "local": "assets/catalog/over-u.mp3"
     },
@@ -534,10 +534,10 @@ window.CATALOG = {
     "releaseCount": 9,
     "firstYear": "2023",
     "latestYear": "2026",
-    "streams": "12,821",
+    "streams": "12,822",
     "monthlyListeners": "103",
     "topTrack": "Painful · 5,514",
     "showsPlayed": 5,
-    "followers": "4,796"
+    "followers": "4,794"
   }
 };
