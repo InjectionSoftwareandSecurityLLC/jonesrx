@@ -60,10 +60,10 @@ window.CATALOG = {
       "appleUrl": "https://music.apple.com/us/album/crash-out/1822544140?i=1822544141&uo=4",
       "spotifyUrl": "",
       "popularity": null,
-      "plays": "619",
+      "plays": "620",
       "playSources": {
         "soundcloud": 256,
-        "youtube": 363
+        "youtube": 364
       },
       "local": "assets/catalog/crash-out.mp3"
     },
@@ -534,8 +534,8 @@ window.CATALOG = {
     "releaseCount": 9,
     "firstYear": "2023",
     "latestYear": "2026",
-    "streams": "12,823",
-    "monthlyListeners": "104",
+    "streams": "12,824",
+    "monthlyListeners": "105",
     "topTrack": "Painful · 5,514",
     "showsPlayed": 5,
     "followers": "4,797"
