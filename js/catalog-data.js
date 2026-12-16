@@ -538,6 +538,6 @@ window.CATALOG = {
     "monthlyListeners": "104",
     "topTrack": "Painful · 5,514",
     "showsPlayed": 5,
-    "followers": "4,797"
+    "followers": "4,794"
   }
 };
