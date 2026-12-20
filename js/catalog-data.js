@@ -535,9 +535,9 @@ window.CATALOG = {
     "firstYear": "2023",
     "latestYear": "2026",
     "streams": "12,825",
-    "monthlyListeners": "108",
+    "monthlyListeners": "104",
     "topTrack": "Painful · 5,514",
-    "showsPlayed": 5,
+    "showsPlayed": 4,
     "followers": "4,797"
   }
 };
