@@ -144,10 +144,10 @@ window.CATALOG = {
       "appleUrl": "https://music.apple.com/us/album/new-low-feat-steelpraud/1779309073?i=1779309075&uo=4",
       "spotifyUrl": "",
       "popularity": null,
-      "plays": "1587",
+      "plays": "1588",
       "playSources": {
         "spotify": 1109,
-        "soundcloud": 164,
+        "soundcloud": 165,
         "youtube": 314
       },
       "local": "assets/catalog/new-low-feat-steelpraud.mp3"
@@ -534,10 +534,10 @@ window.CATALOG = {
     "releaseCount": 9,
     "firstYear": "2023",
     "latestYear": "2026",
-    "streams": "12,832",
-    "monthlyListeners": "106",
+    "streams": "12,833",
+    "monthlyListeners": "104",
     "topTrack": "Painful · 5,515",
     "showsPlayed": 4,
-    "followers": "4,795"
+    "followers": "4,798"
   }
 };
