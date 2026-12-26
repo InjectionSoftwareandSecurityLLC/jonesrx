@@ -60,9 +60,9 @@ window.CATALOG = {
       "appleUrl": "https://music.apple.com/us/album/crash-out/1822544140?i=1822544141&uo=4",
       "spotifyUrl": "",
       "popularity": null,
-      "plays": "620",
+      "plays": "621",
       "playSources": {
-        "soundcloud": 256,
+        "soundcloud": 257,
         "youtube": 364
       },
       "local": "assets/catalog/crash-out.mp3"
@@ -295,10 +295,10 @@ window.CATALOG = {
       "appleUrl": "https://music.apple.com/us/album/awhf/1778545382?i=1778545383&uo=4",
       "spotifyUrl": "",
       "popularity": null,
-      "plays": "66",
+      "plays": "67",
       "playSources": {
         "soundcloud": 6,
-        "youtube": 60
+        "youtube": 61
       },
       "local": "assets/catalog/awhf.mp3"
     },
@@ -534,10 +534,10 @@ window.CATALOG = {
     "releaseCount": 9,
     "firstYear": "2023",
     "latestYear": "2026",
-    "streams": "12,833",
-    "monthlyListeners": "104",
+    "streams": "12,835",
+    "monthlyListeners": "103",
     "topTrack": "Painful · 5,515",
     "showsPlayed": 4,
-    "followers": "4,798"
+    "followers": "4,796"
   }
 };

@@ -18,14 +18,14 @@
   },
   "totals": {
     "streams": "",
-    "monthlyListeners": "104",
+    "monthlyListeners": "103",
     "topTrack": ""
   },
   "_followers": "Social follower counts summed into the About 'followers' stat. All five are refreshed automatically by tools/fetch_plays.py (TikTok from page JSON, Instagram and Facebook from the og:description served to link-preview crawlers, YouTube via the Data API, SoundCloud from profile hydration). A failed scrape keeps the previous value rather than zeroing it; a hand-entered number here survives until the next successful scrape overwrites it.",
   "followers": {
     "youtube": 58,
     "soundcloud": 17,
-    "tiktok": 4038,
+    "tiktok": 4036,
     "instagram": 569,
     "facebook": 116
   },
@@ -56,7 +56,7 @@
       "youtube": 38
     },
     "crash-out": {
-      "soundcloud": 256,
+      "soundcloud": 257,
       "youtube": 364
     },
     "give-up-go-home": {
@@ -100,7 +100,7 @@
     },
     "awhf": {
       "soundcloud": 6,
-      "youtube": 60
+      "youtube": 61
     },
     "bloodline": {
       "soundcloud": 2,
