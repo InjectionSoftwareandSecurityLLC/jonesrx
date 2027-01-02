@@ -399,9 +399,9 @@ window.CATALOG = {
       "appleUrl": "https://music.apple.com/us/album/vices/1778581995?i=1778581998&uo=4",
       "spotifyUrl": "",
       "popularity": null,
-      "plays": "115",
+      "plays": "116",
       "playSources": {
-        "soundcloud": 89,
+        "soundcloud": 90,
         "youtube": 26
       },
       "local": "assets/catalog/vices.mp3"
@@ -534,10 +534,10 @@ window.CATALOG = {
     "releaseCount": 9,
     "firstYear": "2023",
     "latestYear": "2026",
-    "streams": "12,836",
-    "monthlyListeners": "97",
+    "streams": "12,837",
+    "monthlyListeners": "113",
     "topTrack": "Painful · 5,515",
     "showsPlayed": 4,
-    "followers": "4,781"
+    "followers": "4,780"
   }
 };

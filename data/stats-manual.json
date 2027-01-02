@@ -18,14 +18,14 @@
   },
   "totals": {
     "streams": "",
-    "monthlyListeners": "97",
+    "monthlyListeners": "113",
     "topTrack": ""
   },
   "_followers": "Social follower counts summed into the About 'followers' stat. All five are refreshed automatically by tools/fetch_plays.py (TikTok from page JSON, Instagram and Facebook from the og:description served to link-preview crawlers, YouTube via the Data API, SoundCloud from profile hydration). A failed scrape keeps the previous value rather than zeroing it; a hand-entered number here survives until the next successful scrape overwrites it.",
   "followers": {
     "youtube": 58,
     "soundcloud": 17,
-    "tiktok": 4038,
+    "tiktok": 4037,
     "instagram": 552,
     "facebook": 116
   },
@@ -122,7 +122,7 @@
       "youtube": 24
     },
     "vices": {
-      "soundcloud": 89,
+      "soundcloud": 90,
       "youtube": 26
     },
     "new-low-feat-steelpraud": {
